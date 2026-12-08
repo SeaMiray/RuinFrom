@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "ruinfrom"
+version = "1.0.0"
+name = "RuinFrom"
+tagline = "Weather existing mesh assets and bake editable variants"
+maintainer = "RuinFrom"
+type = "add-on"
+blender_version_min = "5.3.0"
+blender_version_max = "5.4.0"
+license = ["SPDX:GPL-3.0-or-later"]
+platforms = ["windows-x64"]
+tags = ["Modeling"]

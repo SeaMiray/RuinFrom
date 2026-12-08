@@ -1,0 +1,19 @@
+[package]
+name = "ruinfrom_core"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.88"
+license = "MIT"
+
+[lib]
+path = "core/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+glam = "0.30"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+spade = "2.15"
+
+[profile.release]
+panic = "unwind"
